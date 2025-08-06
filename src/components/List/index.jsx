@@ -1,4 +1,3 @@
-import { React } from 'react'
 import Item from '../Item/index'
 
 const List = props => {
